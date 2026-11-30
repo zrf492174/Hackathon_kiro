@@ -68,7 +68,7 @@ Data is fetched from the site's own `data/` folder (works under the `/Hackathon_
 
 ### Homage credit
 
-Inspired by classic horror cinema, including Silent Hill and The Mist. All artwork is original inline SVG/CSS; no film designs are copied or traced.
+Inspired by the general mood of classic horror cinema and fog-bound folklore. All artwork is original inline SVG/CSS; no film designs are copied or traced.
 
 ## v5 story: one night in five chapters
 
@@ -98,3 +98,22 @@ The scenes are now one linear story instead of separate buttons. A story bar at 
 ### Licensing stance
 
 Every visual and sound in v5 is original: inline SVG, CSS, canvas and Web Audio synthesis, written for this project. No photos, recordings, fonts or designs from films or games were added, and no trademarked names appear in the visible UI. If real photos or recordings are added later, use only CC0 or self-made files and record each one in `public/assets/manifest.json`, then run `npm run assets:credits` so `CREDITS.md` stays complete (see `.kiro/steering/assets-policy.md`).
+
+## Kiroween 2026 submission
+
+- **Category:** Costume Contest (a haunting, polished UI whose spooky design is the function).
+- **Live app:** https://zrf492174.github.io/Hackathon_kiro/
+- **Licence:** [MIT](LICENSE). Third-party asset credits are in [CREDITS.md](CREDITS.md).
+- **Kiro files:** [`.kiro/`](.kiro) holds steering (`steering/`), specs (`specs/`, written retrospectively) and hooks (`hooks/`, added during the submission step; they only auto-run in Kiro IDE).
+- **Submission materials:** [`submission/`](submission/README.md): Devpost text, Kiro write-up, video script, social post, blog outline, checklists.
+
+### Run locally
+
+```bash
+npm ci
+npm run dev   # Vite dev server, open the URL it prints
+npm test    # vitest, including fast-check property tests
+npm run build
+npm run test:e2e   # Playwright + axe
+npm run assets:verify
+```
