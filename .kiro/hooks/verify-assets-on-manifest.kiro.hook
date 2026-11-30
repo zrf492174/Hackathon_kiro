@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "name": "Verify asset licences",
+  "description": "Check licences when the manifest or collectors change.",
+  "version": "1",
+  "when": { "type": "fileEdited", "patterns": ["public/assets/manifest.json","scripts/collect/**/*.ts"] },
+  "then": { "type": "askAgent", "prompt": "Run npm run assets:verify and confirm every asset has a whitelisted licence." }
+}

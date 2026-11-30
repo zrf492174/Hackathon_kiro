@@ -38,7 +38,7 @@ app.innerHTML = `
     <p class="tagline">Something is watching from the fog.</p>
     <div id="live" class="sr-only" aria-live="polite"></div>
   </main>
-  <footer class="site-footer"><a href="https://github.com/zrf492174/Hackathon_kiro/blob/main/CREDITS.md" rel="noopener">Credits and licenses</a></footer>
+  <footer class="site-footer"><a href="https://github.com/zrf492174/Hackathon_kiro/blob/main/CREDITS.md" rel="noopener">Credits and licenses</a> · <a href="https://github.com/zrf492174/Hackathon_kiro/blob/main/LICENSE" rel="noopener">MIT License</a> · <a href="https://github.com/zrf492174/Hackathon_kiro" rel="noopener">Source</a> · <a href="https://kiroween.devpost.com/" rel="noopener">Kiroween 2026</a></footer>
   <canvas id="fog" class="fx" aria-hidden="true"></canvas>
   <div class="fx light" aria-hidden="true"><div class="light__pool"></div></div>
   <div class="fx vignette" aria-hidden="true"></div>

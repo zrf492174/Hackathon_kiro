@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "name": "Lint on save",
+  "description": "Run lint after source edits.",
+  "version": "1",
+  "when": { "type": "fileEdited", "patterns": ["src/**/*.ts","scripts/**/*.ts"] },
+  "then": { "type": "askAgent", "prompt": "Run npm run lint and fix any problems." }
+}
