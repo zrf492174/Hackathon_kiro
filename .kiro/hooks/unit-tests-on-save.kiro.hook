@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "name": "Unit tests on save",
+  "description": "Run vitest after source or test edits.",
+  "version": "1",
+  "when": { "type": "fileEdited", "patterns": ["src/**/*.ts","tests/unit/**/*.ts"] },
+  "then": { "type": "askAgent", "prompt": "Run npm test and fix failing tests." }
+}
